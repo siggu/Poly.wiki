@@ -2,7 +2,7 @@
 
 ## 목차
 
-### [1. 프로젝트 개요](https://github.com/siggu/Poly/wiki/introduction.md)
+### [1. 프로젝트 개요](https://github.com/siggu/Poly/wiki/introduction)
 
 - 기획 배경
 
@@ -12,7 +12,7 @@
 
 - 주요 기능
 
-### [2. 기술 스택](https://github.com/siggu/Poly/wiki/tech_stack.md)
+### [2. 기술 스택](https://github.com/siggu/Poly/wiki/tech_stack)
 
 - AI/ML
 
@@ -24,7 +24,7 @@
 
 - Collaboration Tool
 
-### [3. 크롤링](https://github.com/siggu/Poly/wiki/crawling.md)
+### [3. 크롤링](https://github.com/siggu/Poly/wiki/crawling)
 
 - 크롤링 방식
 
@@ -34,7 +34,7 @@
 
 - LLM 기반 데이터 구조화
 
-### [4. 데이터베이스](https://github.com/siggu/Poly/wiki/db.md)
+### [4. 데이터베이스](https://github.com/siggu/Poly/wiki/db)
 
 - DB 업로드
 
@@ -42,7 +42,7 @@
 
 - DB 보강
 
-### [5. 에이전트](https://github.com/siggu/Poly/wiki/agent.md)
+### [5. 에이전트](https://github.com/siggu/Poly/wiki/agent)
 
 - 메인 파이프라인
 
